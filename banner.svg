@@ -2,13 +2,13 @@
 <rect width="1200" height="420" rx="18" fill="#0E1626"/>
 <g font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-style="italic" font-weight="900">
 <text x="64" y="92" font-size="40" fill="#F5B81C" letter-spacing="3">SISMOS</text>
-<text x="64" y="208" font-size="58" fill="#F4F6FA">DETECTA DEFECTOS</text>
-<text x="64" y="274" font-size="58" fill="#F5B81C">ANTES QUE TU CLIENTE</text>
+<text x="64" y="204" font-size="48" fill="#F4F6FA">DETECTA DEFECTOS</text>
+<text x="64" y="260" font-size="48" fill="#F5B81C">ANTES QUE TU CLIENTE</text>
 </g>
 <g font-family="'Helvetica Neue',Arial,sans-serif">
 <text x="66" y="116" font-size="13" fill="#8C97AB" letter-spacing="2.5">WALK FOR THE FUTURE</text>
-<text x="66" y="328" font-size="23" fill="#C9D1DE">Visión artificial industrial con IA en el borde</text>
-<text x="66" y="368" font-size="19" font-weight="700" fill="#F5B81C">sismos.es</text>
+<text x="66" y="318" font-size="23" fill="#C9D1DE">Visión artificial industrial con IA en el borde</text>
+<text x="66" y="358" font-size="19" font-weight="700" fill="#F5B81C">sismos.es</text>
 </g>
 <g transform="translate(800 70)">
 <rect width="336" height="280" rx="10" fill="#172238"/>
