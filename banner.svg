@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="SISMOS: detecta defectos antes que tu cliente">
+<rect width="1200" height="420" rx="18" fill="#0E1626"/>
+<g font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-style="italic" font-weight="900">
+<text x="64" y="92" font-size="40" fill="#F5B81C" letter-spacing="3">SISMOS</text>
+<text x="64" y="208" font-size="58" fill="#F4F6FA">DETECTA DEFECTOS</text>
+<text x="64" y="274" font-size="58" fill="#F5B81C">ANTES QUE TU CLIENTE</text>
+</g>
+<g font-family="'Helvetica Neue',Arial,sans-serif">
+<text x="66" y="116" font-size="13" fill="#8C97AB" letter-spacing="2.5">WALK FOR THE FUTURE</text>
+<text x="66" y="328" font-size="23" fill="#C9D1DE">Visión artificial industrial con IA en el borde</text>
+<text x="66" y="368" font-size="19" font-weight="700" fill="#F5B81C">sismos.es</text>
+</g>
+<g transform="translate(800 70)">
+<rect width="336" height="280" rx="10" fill="#172238"/>
+<path d="M0 34V10a10 10 0 0 1 10-10h24M302 0h24a10 10 0 0 1 10 10v24M336 246v24a10 10 0 0 1-10 10h-24M34 280H10a10 10 0 0 1-10-10v-24" fill="none" stroke="#F5B81C" stroke-width="3"/>
+<g fill="#5B6A85" stroke="#8C97AB" stroke-width="2">
+<path id="n" d="M92 58l22 13v26l-22 13-22-13V71z"/>
+<use href="#n" x="152"/>
+<use href="#n" y="124"/>
+<use href="#n" x="152" y="124"/>
+</g>
+<g fill="#172238" stroke="#8C97AB" stroke-width="2">
+<circle cx="92" cy="84" r="10"/><circle cx="244" cy="84" r="10"/><circle cx="92" cy="208" r="10"/>
+</g>
+<g fill="none" stroke-width="2.5">
+<rect x="54" y="44" width="76" height="80" rx="4" stroke="#3DDC84"/>
+<rect x="206" y="44" width="76" height="80" rx="4" stroke="#3DDC84"/>
+<rect x="54" y="168" width="76" height="80" rx="4" stroke="#3DDC84"/>
+<rect x="206" y="168" width="76" height="80" rx="4" stroke="#FF5A5A"/>
+</g>
+<g font-family="'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" fill="#0E1626">
+<rect x="54" y="26" width="58" height="18" rx="4" fill="#3DDC84"/><text x="60" y="39">OK 96%</text>
+<rect x="206" y="26" width="58" height="18" rx="4" fill="#3DDC84"/><text x="212" y="39">OK 94%</text>
+<rect x="54" y="150" width="58" height="18" rx="4" fill="#3DDC84"/><text x="60" y="163">OK 95%</text>
+<rect x="206" y="150" width="66" height="18" rx="4" fill="#FF5A5A"/><text x="212" y="163">NOK 91%</text>
+</g>
+</g>
+</svg>
