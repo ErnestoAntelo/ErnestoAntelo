@@ -4,15 +4,17 @@
 
 Soy director ejecutivo de [SISMOS](https://sismos.es). Hacemos la visión artificial con IA accesible para cualquier planta de producción industrial: subes fotos de tus piezas, la IA te ayuda a etiquetarlas, entrenas tu modelo y lo pruebas con piezas nuevas antes de llevarlo a tu línea.
 
-## Empieza por donde te sirva
+<p align="center">
+<a href="https://sismos.es/demo"><img src="btn-demo.svg" alt="Ver la demo con Sasha" height="52"></a>
+&nbsp;&nbsp;
+<a href="https://sismos.es/labeler/projects/new"><img src="btn-gratis.svg" alt="Crear proyecto gratis" height="52"></a>
+</p>
 
-| Si quieres… | Entra aquí |
-| :-- | :-- |
-| Ver la plataforma con tu propio caso, en directo y gratis | [Demo de 30 minutos con Sasha](https://sismos.es/demo) |
-| Entrenar tu primer modelo hoy, sin tarjeta | [Crear proyecto gratis](https://sismos.es/labeler/projects/new) |
-| Un equipo de inspección en tu línea | [Solicitar Visor IA](https://sismos.es/visor-ia/solicitar) |
-| Saber cuánto te cuestan los defectos | [Calculadora de pérdidas](https://sismos.es/herramientas/calculadora-roi) |
-| Comparar el acceso gratis y el de pago | [Planes y precios](https://sismos.es/planes) |
+<p align="center">
+<a href="https://sismos.es/visor-ia/solicitar">Solicitar Visor IA</a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://sismos.es/herramientas/calculadora-roi">Calculadora de pérdidas</a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://sismos.es/planes">Planes y precios</a>
+</p>
 
 ## Piezas raras: inspección desde el primer día, solo con piezas buenas
 
@@ -48,7 +50,7 @@ Más de un año en operación continua en un entorno cárnico de La Bureba (Burg
 
 ## Con quién trabajamos
 
-<a href="https://sismos.es/partners"><img src="con-el-apoyo-de.png" alt="Con el apoyo de ENISA (Empresa Emergente certificada), SPRI Gobierno Vasco, BEAZ Bizkaia y Lanzadera" width="100%"></a>
+<a href="https://sismos.es/partners"><img src="con-el-apoyo-de.png?v=2" alt="Con el apoyo de ENISA (Empresa Emergente certificada), SPRI Gobierno Vasco, BEAZ Bizkaia y Lanzadera" width="100%"></a>
 
 - **Programas e instituciones de apoyo:** [ENISA](https://www.enisa.es) (Empresa Emergente certificada), [SPRI](https://www.spri.eus), [BEAZ](https://www.beaz.bizkaia.eus) y [Lanzadera](https://lanzadera.es).
 - **Proveedores de tecnología:** Iberoptics en óptica, iluminación y pruebas; Hikrobot como fabricante de cámaras.
@@ -56,25 +58,27 @@ Más de un año en operación continua en un entorno cárnico de La Bureba (Burg
 
 El resto del ecosistema está en [Partners](https://sismos.es/partners).
 
-## Recursos
-
-- [Guía: cómo implementar IA en fabricación](https://sismos.es/recursos/articulos/como-implementar-ia-en-fabricacion)
-- [Blog y recursos](https://sismos.es/recursos)
-- [Preguntas frecuentes](https://sismos.es/faq)
-- [Sobre nosotros](https://sismos.es/sobre-nosotros)
-
 ## Hablemos
 
-| Canal | Enlace |
-| :-- | :-- |
-| Web | [sismos.es](https://sismos.es) |
-| Contacto | [sismos.es/contacto](https://sismos.es/contacto) |
-| Correo | [hola@sismos.es](mailto:hola@sismos.es) |
-| WhatsApp | [+34 614 263 586](https://wa.me/34614263586) |
-| LinkedIn | [company/sismos](https://www.linkedin.com/company/sismos/) |
-| YouTube | [@sismos_es](https://www.youtube.com/@sismos_es) |
-| Instagram | [@sismos.es](https://www.instagram.com/sismos.es/) |
+<p align="center">
+<a href="https://sismos.es"><img src="contacto-web.svg" alt="sismos.es" height="36"></a>
+<a href="mailto:hola@sismos.es"><img src="contacto-correo.svg" alt="hola@sismos.es" height="36"></a>
+<a href="https://wa.me/34614263586"><img src="contacto-whatsapp.svg" alt="WhatsApp" height="36"></a>
+<a href="https://www.linkedin.com/company/sismos/"><img src="contacto-linkedin.svg" alt="LinkedIn" height="36"></a>
+<a href="https://www.youtube.com/@sismos_es"><img src="contacto-youtube.svg" alt="YouTube" height="36"></a>
+<a href="https://www.instagram.com/sismos.es/"><img src="contacto-instagram.svg" alt="Instagram" height="36"></a>
+</p>
 
+<p align="center">
+<a href="https://sismos.es/contacto">Formulario de contacto</a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://sismos.es/recursos/articulos/como-implementar-ia-en-fabricacion">Guía para implementar IA en fabricación</a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://sismos.es/recursos">Blog</a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://sismos.es/faq">Preguntas frecuentes</a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://sismos.es/sobre-nosotros">Sobre nosotros</a>
+</p>
+
+<p align="center">
 <a href="https://sismos.es"><img src="logo-sismos.svg" alt="SISMOS, walk for the future" width="170"></a>
+</p>
 
-<sub>SISMOS SYSTEMS, S.L. Bilbao, Burgos y Valencia. Hecho en España; tus datos se quedan en la UE.</sub>
+<p align="center"><sub>SISMOS SYSTEMS, S.L. Bilbao, Burgos y Valencia. Hecho en España; tus datos se quedan en la UE.</sub></p>
