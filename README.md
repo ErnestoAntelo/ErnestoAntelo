@@ -1,4 +1,4 @@
-<a href="https://sismos.es"><img src="banner.svg" alt="SISMOS: detecta defectos antes que tu cliente. Visión artificial industrial con IA en el borde." width="100%"></a>
+<a href="https://sismos.es"><img src="banner.svg?v=2" alt="SISMOS: detecta defectos antes que tu cliente. Visión artificial industrial con IA en el borde." width="100%"></a>
 
 ## Hola, soy Ernesto Antelo
 
