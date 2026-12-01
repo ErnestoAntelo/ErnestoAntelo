@@ -1,4 +1,4 @@
-<a href="https://sismos.es"><img src="banner.svg?v=2" alt="SISMOS: detecta defectos antes que tu cliente. Visión artificial industrial con IA en el borde." width="100%"></a>
+<a href="https://sismos.es"><picture><source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg"><img src="banner.svg?v=2" alt="SISMOS: detecta defectos antes que tu cliente. Visión artificial industrial con IA en el borde." width="100%"></picture></a>
 
 ## Hola, soy Ernesto Antelo
 
@@ -19,6 +19,12 @@ Soy director ejecutivo de [SISMOS](https://sismos.es). Hacemos la visión artifi
 ## Piezas raras: inspección desde el primer día, solo con piezas buenas
 
 Le enseñas al Visor IA unas decenas de fotos de piezas buenas. Con eso aprende cómo es una pieza buena y, desde ese momento, aparta en la línea cualquier pieza que no se parezca a ellas. Sobre la pieza rara pinta un mapa de calor, amarillo donde algo es un poco distinto y rojo donde es muy distinto, para que el operario vea de un vistazo dónde está el problema.
+
+<p align="center">
+<img src="piezas-raras.jpg" alt="A la izquierda, una pieza buena. A la derecha, una pieza rara con el mapa de calor que marca dónde está el problema." width="88%">
+<br>
+<sub>Ensayo real: a la izquierda, una pieza buena; a la derecha, una pieza rara con el mapa de calor que pinta el Visor IA.</sub>
+</p>
 
 - **Empieza el mismo día.** Sin juntar fotos de defectos durante meses ni etiquetar nada.
 - **Aparta lo que nunca ha visto**, incluidos defectos que nadie le enseñó.
@@ -78,7 +84,7 @@ El resto del ecosistema está en [Partners](https://sismos.es/partners).
 </p>
 
 <p align="center">
-<a href="https://sismos.es"><img src="logo-sismos.svg" alt="SISMOS, walk for the future" width="170"></a>
+<a href="https://sismos.es"><picture><source media="(prefers-color-scheme: dark)" srcset="logo-sismos-blanco.svg"><img src="logo-sismos.svg" alt="SISMOS, walk for the future" width="170"></picture></a>
 </p>
 
 <p align="center"><sub>SISMOS SYSTEMS, S.L. Bilbao, Burgos y Valencia. Hecho en España; tus datos se quedan en la UE.</sub></p>
