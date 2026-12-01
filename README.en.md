@@ -65,15 +65,43 @@ More than a year in continuous operation in a meat-processing environment in La 
 - **On the platform:** [AI Labeler](https://sismos.es/labeler) with AI-assisted labeling (SAM3) and model training in the cloud.
 - **Integrations:** [how it connects to your plant](https://sismos.es/integraciones).
 
-## Who we work with
+## Customers
 
-<a href="https://sismos.es/partners"><img src="con-el-apoyo-de.png?v=2" alt="Supported by ENISA (certified Emerging Company), SPRI Basque Government, BEAZ Bizkaia and Lanzadera" width="100%"></a>
+<p align="center"><img src="clientes.png" alt="IONLY Batteries and Industrias GES logos" width="100%"></p>
 
-- **Support programs and institutions:** [ENISA](https://www.enisa.es) (certified Emerging Company), [SPRI](https://www.spri.eus), [BEAZ](https://www.beaz.bizkaia.eus) and [Lanzadera](https://lanzadera.es).
-- **Technology suppliers:** Iberoptics for optics, lighting and testing; Hikrobot as camera manufacturer.
-- **Associations:** ACICAE.
+- **IONLY Batteries** (batteries): inspection of misplaced parts before welding.
+- **Industrias GES** (automotive): inspection of thread defects.
 
-The rest of the ecosystem is on [Partners](https://sismos.es/partners).
+## Support ecosystem
+
+**Acceleration**
+
+<p align="center"><img src="apoyo-aceleracion.png" alt="Lanzadera, AgroBankTech and BTOTech logos" width="100%"></p>
+
+[Lanzadera](https://lanzadera.es), [AgroBankTech Digital INNovation](https://agrobank.btotech.es) with [BTOTech](https://btotech.es), and Santander X.
+
+**Institutional support**
+
+<p align="center"><img src="apoyo-institucional.png" alt="ENISA, SPRI, BEAZ, DIHBU 4.0, DIGIS3, Burgos Chamber of Commerce, Fundación Caja de Burgos and Polo Positivo logos" width="100%"></p>
+
+[ENISA](https://www.enisa.es) (certified Emerging Company), [SPRI](https://www.spri.eus), [BEAZ](https://www.beaz.bizkaia.eus), [DIHBU 4.0](https://www.dihbu40.es), [DIGIS3](https://digis3.eu/es), [Burgos Chamber of Commerce](https://www.camaraburgos.com), [Fundación Caja de Burgos](https://www.cajadeburgos.com) and [Polo Positivo](https://polopositivo.es).
+
+**Startup programs**
+
+<p align="center"><img src="apoyo-programas.png" alt="AWS Startups and SOLIDWORKS for Startups logos" width="100%"></p>
+
+AWS Startups, SOLIDWORKS for Startups, Microsoft Azure, Google Cloud for Startups and NVIDIA Inception.
+
+**Technology partners and suppliers**
+
+- [LIN3S](https://lin3s.com), strategic and technology partner.
+- IOThing, on the industrialization of the device.
+- Iberoptics, for optics, lighting and testing; Hikrobot, as camera manufacturer.
+- Ultralytics, JG Automotive and i.net.
+
+**Associations**
+
+- ACICAE.
 
 ## Let's talk
 
