@@ -1,3 +1,5 @@
+<p align="right"><b>Español</b> | <a href="README.en.md">English</a></p>
+
 <a href="https://sismos.es"><picture><source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg"><img src="banner.svg?v=2" alt="SISMOS: detecta defectos antes que tu cliente. Visión artificial industrial con IA en el borde." width="100%"></picture></a>
 
 ## Hola, soy Ernesto Antelo
@@ -47,6 +49,15 @@ En un ensayo real apartó las 44 piezas malas, a cambio de revisar algunas buena
 Más de un año en operación continua en un entorno cárnico de La Bureba (Burgos), desde enero de 2025. [Lee la validación en industria cárnica](https://sismos.es/soluciones/caso-carnico).
 
 ## Cómo lo construimos
+
+<p align="center">
+<img src="tec-yolo.svg" alt="YOLO" height="30">
+<img src="tec-onnx.svg" alt="ONNX" height="30">
+<img src="tec-hailo.svg" alt="Hailo" height="30">
+<img src="tec-raspberry-pi.svg" alt="Raspberry Pi" height="30">
+<img src="tec-sam3.svg" alt="SAM3" height="30">
+<img src="tec-usb3-gige.svg" alt="USB3 / GigE" height="30">
+</p>
 
 - **Un mismo Visor IA para cada aplicación.** Elegimos la cámara, la óptica y la iluminación según el caso y reutilizamos el mismo [Visor IA](https://sismos.es/producto) y la misma plataforma.
 - **Cámaras industriales USB3 y GigE** de distintas resoluciones según la aplicación. Con el apoyo de Iberoptics probamos cámaras industriales Hikrobot con el Visor IA.
