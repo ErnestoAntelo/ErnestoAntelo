@@ -24,10 +24,10 @@
 <path fill="#2d547d" d="M265.85,61.83l-2.89-3.17h-4.27v-1.76h4.75c1.43,0,2.18-.82,2.18-2.29s-.82-2.2-2.18-2.2h-6.21v9.41h-1.98v-11.4h8.19c2.6,0,4.14,1.62,4.14,4.16,0,1.88-.88,3.22-2.35,3.78l3.43,3.47h-2.82Z"/>
 <path fill="#2d547d" d="M270.94,61.83v-11.4h10.18v1.99h-8.2v7.42h8.22v1.99h-10.2ZM274.38,56.87v-1.68h6.32v1.68h-6.32Z"/>
 </svg>
-<rect x="64" y="258" width="684" height="10" fill="#F5C315"/>
+<rect x="64" y="254" width="646" height="10" fill="#F5C315"/>
 <g font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-style="italic" font-weight="900" fill="#384975">
-<text x="64" y="198" font-size="40">CATCH DEFECTS</text>
-<text x="64" y="246" font-size="40">BEFORE YOUR CUSTOMER DOES</text>
+<text x="64" y="198" font-size="36">CATCH DEFECTS</text>
+<text x="64" y="242" font-size="36">BEFORE YOUR CUSTOMER DOES</text>
 </g>
 <g font-family="'Helvetica Neue',Arial,sans-serif">
 <text x="66" y="320" font-size="23" fill="#4B5672">Industrial machine vision with edge AI</text>
