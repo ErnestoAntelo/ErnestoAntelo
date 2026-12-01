@@ -51,12 +51,12 @@ Más de un año en operación continua en un entorno cárnico de La Bureba (Burg
 ## Cómo lo construimos
 
 <p align="center">
-<img src="tec-yolo.svg" alt="YOLO" height="30">
-<img src="tec-onnx.svg" alt="ONNX" height="30">
-<img src="tec-hailo.svg" alt="Hailo" height="30">
-<img src="tec-raspberry-pi.svg" alt="Raspberry Pi" height="30">
-<img src="tec-sam3.svg" alt="SAM3" height="30">
-<img src="tec-usb3-gige.svg" alt="USB3 / GigE" height="30">
+<a href="https://www.ultralytics.com"><img src="tec-yolo.svg" alt="YOLO" height="30"></a>
+<a href="https://onnx.ai"><img src="tec-onnx.svg" alt="ONNX" height="30"></a>
+<a href="https://hailo.ai"><img src="tec-hailo.svg" alt="Hailo" height="30"></a>
+<a href="https://www.raspberrypi.com"><img src="tec-raspberry-pi.svg" alt="Raspberry Pi" height="30"></a>
+<a href="https://sismos.es/labeler"><img src="tec-sam3.svg" alt="SAM3" height="30"></a>
+<a href="https://sismos.es/integraciones"><img src="tec-usb3-gige.svg" alt="USB3 / GigE" height="30"></a>
 </p>
 
 - **Un mismo Visor IA para cada aplicación.** Elegimos la cámara, la óptica y la iluminación según el caso y reutilizamos el mismo [Visor IA](https://sismos.es/producto) y la misma plataforma.
@@ -76,7 +76,7 @@ Más de un año en operación continua en un entorno cárnico de La Bureba (Burg
 
 **Aceleración**
 
-<p align="center"><img src="apoyo-aceleracion.png" alt="Logos de Lanzadera, AgroBankTech y BTOTech" width="100%"></p>
+<p align="center"><img src="apoyo-aceleracion.png?v=2" alt="Logos de Lanzadera, AgroBankTech, BTOTech y Santander X" width="100%"></p>
 
 [Lanzadera](https://lanzadera.es), [AgroBankTech Digital INNovation](https://agrobank.btotech.es) con [BTOTech](https://btotech.es), y Santander X.
 
@@ -88,9 +88,9 @@ Más de un año en operación continua en un entorno cárnico de La Bureba (Burg
 
 **Programas para startups**
 
-<p align="center"><img src="apoyo-programas.png" alt="Logos de AWS Startups y SOLIDWORKS for Startups" width="100%"></p>
+<p align="center"><img src="apoyo-programas.png?v=2" alt="Logos de AWS Startups, SOLIDWORKS for Startups, Google for Startups y NVIDIA Inception, y el nombre de Microsoft for Startups" width="100%"></p>
 
-AWS Startups, SOLIDWORKS for Startups, Microsoft Azure, Google Cloud for Startups y NVIDIA Inception.
+AWS Startups, SOLIDWORKS for Startups, Google for Startups, Microsoft for Startups y NVIDIA Inception.
 
 **Partners y proveedores de tecnología**
 
