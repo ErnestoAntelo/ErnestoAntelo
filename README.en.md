@@ -23,7 +23,7 @@ I'm the CEO of [SISMOS](https://sismos.es). We make AI machine vision accessible
 You show the Visor IA a few dozen photos of good parts. From those it learns what a good part looks like and, from that moment on, it sets aside on the line any part that does not resemble them. Over the odd part it paints a heat map, yellow where something is slightly different and red where it is very different, so the operator sees at a glance where the problem is.
 
 <p align="center">
-<img src="piezas-raras.jpg" alt="On the left, a good part. On the right, an odd part with the heat map that marks where the problem is." width="88%">
+<a href="https://sismos.es/demo"><img src="piezas-raras.jpg" alt="On the left, a good part. On the right, an odd part with the heat map that marks where the problem is." width="88%"></a>
 <br>
 <sub>Real trial: a good part on the left; on the right, an odd part with the heat map painted by the Visor IA.</sub>
 </p>
@@ -67,7 +67,7 @@ More than a year in continuous operation in a meat-processing environment in La 
 
 ## Customers
 
-<p align="center"><img src="clientes.png" alt="IONLY Batteries and Industrias GES logos" width="100%"></p>
+<p align="center"><a href="https://sismos.es/soluciones"><img src="clientes.png" alt="IONLY Batteries and Industrias GES logos" width="100%"></a></p>
 
 - **IONLY Batteries** (batteries): inspection of misplaced parts before welding.
 - **Industrias GES** (automotive): inspection of thread defects.
@@ -76,19 +76,19 @@ More than a year in continuous operation in a meat-processing environment in La 
 
 **Acceleration**
 
-<p align="center"><img src="apoyo-aceleracion.png?v=2" alt="Lanzadera, AgroBankTech, BTOTech and Santander X logos" width="100%"></p>
+<p align="center"><a href="https://sismos.es/partners"><img src="apoyo-aceleracion.png?v=2" alt="Lanzadera, AgroBankTech, BTOTech and Santander X logos" width="100%"></a></p>
 
 [Lanzadera](https://lanzadera.es), [AgroBankTech Digital INNovation](https://agrobank.btotech.es) with [BTOTech](https://btotech.es), and Santander X.
 
 **Institutional support**
 
-<p align="center"><img src="apoyo-institucional.png" alt="ENISA, SPRI, BEAZ, DIHBU 4.0, DIGIS3, Burgos Chamber of Commerce, Fundación Caja de Burgos and Polo Positivo logos" width="100%"></p>
+<p align="center"><a href="https://sismos.es/partners"><img src="apoyo-institucional.png" alt="ENISA, SPRI, BEAZ, DIHBU 4.0, DIGIS3, Burgos Chamber of Commerce, Fundación Caja de Burgos and Polo Positivo logos" width="100%"></a></p>
 
 [ENISA](https://www.enisa.es) (certified Emerging Company), [SPRI](https://www.spri.eus), [BEAZ](https://www.beaz.bizkaia.eus), [DIHBU 4.0](https://www.dihbu40.es), [DIGIS3](https://digis3.eu/es), [Burgos Chamber of Commerce](https://www.camaraburgos.com), [Fundación Caja de Burgos](https://www.cajadeburgos.com) and [Polo Positivo](https://polopositivo.es).
 
 **Startup programs**
 
-<p align="center"><img src="apoyo-programas.png?v=2" alt="AWS Startups, SOLIDWORKS for Startups, Google for Startups and NVIDIA Inception logos, and the Microsoft for Startups name" width="100%"></p>
+<p align="center"><a href="https://sismos.es/partners"><img src="apoyo-programas.png?v=2" alt="AWS Startups, SOLIDWORKS for Startups, Google for Startups and NVIDIA Inception logos, and the Microsoft for Startups name" width="100%"></a></p>
 
 AWS Startups, SOLIDWORKS for Startups, Google for Startups, Microsoft for Startups and NVIDIA Inception.
 
